@@ -15,5 +15,5 @@
 |1|0|1             |0               |1              |0                |Pass     |
 |1|1|0             |1               |0              |1                |Pass     |
 
-## Figure 2: Vivado Simulation Screenshot
+### Figure 2: Vivado Simulation Screenshot
 <img width="543" alt="Half Adder Simulation" src="https://github.com/user-attachments/assets/892252cd-3e2e-4e3c-8a65-2f6a120cb65a">
